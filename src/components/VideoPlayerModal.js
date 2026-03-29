@@ -46,20 +46,17 @@ export default function VideoPlayerModal({ initialIndex, items, onClose }) {
     if (!currentItem) return null;
 
     return (
-        <div className="player-overlay" onClick={onClose}>
+             <div className="player-overlay" onClick={onClose}>
             <div className="player-container" onClick={(e) => e.stopPropagation()}>
                 <button className="close-btn" onClick={onClose}>✕</button>
 
                 <div className="video-wrapper">
-                    {currentItem.playbackId ? (
-                        <MuxPlayer
-                            playbackId={currentItem.playbackId}
-                            streamType="on-demand"
-                            autoPlay
-                            // muted={false} // Default behavior is usually unmuted if user initiated
-                            style={{ height: '100%', width: '100%' }}
-                            accentColor="#e50914"
-                        />
+                    {currentItem.video ?(
+                        <video controls autoPlay style={{ height:
+                            "100%", width: "100%"}}>
+                                <source src={currentItem.video}
+                            type="video/mp4" />
+                            </video>
                     ) : (
                         <div className="no-video">
                             <img src={currentItem.image} alt={currentItem.title} />

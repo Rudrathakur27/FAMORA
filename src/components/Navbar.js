@@ -20,7 +20,7 @@ export default function Navbar() {
   return (
     <nav className={`navbar ${isScrolled ? 'scrolled' : ''}`}>
       <div className="left-section">
-        <div className="logo">CHOCOFLIX</div>
+        <div className="logo">FAMORA</div>
         <div className="nav-links">
           <a href="#" className="active">Home</a>
           <a href="#">Memories</a>

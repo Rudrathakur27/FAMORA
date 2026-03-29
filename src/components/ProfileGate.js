@@ -20,7 +20,7 @@ export default function ProfileGate({ onEnter, profile, canSkipPin }) {
 
   const handleUnlock = (e) => {
     e.preventDefault();
-    if (pin === 'sukudkutta') {
+    if (pin === 'mumma') {
       setIsEntering(true);
       setTimeout(() => {
         onEnter();
@@ -49,7 +49,7 @@ export default function ProfileGate({ onEnter, profile, canSkipPin }) {
           </>
         ) : (
           <div className="pin-container">
-            <h2>Only for Sukudkutta's People</h2>
+            <h2>THIS IS FOR MY CUTE FAMILY</h2>
             <p>Enter PIN to access.</p>
 
             <form onSubmit={handleUnlock} className="pin-form">
