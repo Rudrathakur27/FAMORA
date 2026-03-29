@@ -1,6 +1,6 @@
-# Chocoflix 🍫
+# FAMORA 🍫
 
-**Chocoflix** is a personal memory streaming application, designed with the aesthetic of a premium streaming platform. It serves as a digital time capsule—"Little pieces of our lives, saved in real time."
+**FAMORA** is a personal memory streaming application, designed with the aesthetic of a premium streaming platform. It serves as a digital time capsule—"Little pieces of our lives, saved in real time."
 
 ## Features
 
